@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Redes em 1 Dia · Estudo para a prova</title>
+<meta name="description" content="Estude Redes de Computadores em um dia: micro-aulas, treino com explicação de cada erro, repetição espaçada no mesmo dia, caderno de erros e simulado, a partir das listas do Prof. Paulo César.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ccircle cx='20' cy='22' r='6' fill='white'/%3E%3Ccircle cx='44' cy='22' r='6' fill='white'/%3E%3Ccircle cx='32' cy='44' r='6' fill='white'/%3E%3Cpath d='M20 22L44 22L32 44Z' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#app">Pular para o conteúdo</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="var(--accent)"/><path d="M20 22L44 22L32 44Z" stroke="#fff" stroke-width="3.5" fill="none"/><circle cx="20" cy="22" r="6.5" fill="#fff"/><circle cx="44" cy="22" r="6.5" fill="#fff"/><circle cx="32" cy="44" r="6.5" fill="#fff"/></svg>Redes <em>em 1 dia</em></a>
+    <div class="tools">
+      <span class="countdown" id="countdown" hidden></span>
+      <button class="pomo" id="pomo" type="button" title="Ciclo de foco: 25 min estudando, 5 min de pausa">Foco 25:00</button>
+      <button class="icon-btn" id="pomoReset" type="button" title="Zerar ciclo de foco" hidden>×</button>
+      <button class="icon-btn" id="tema" type="button" title="Alternar tema claro/escuro" aria-label="Alternar tema">◐</button>
+    </div>
+  </div>
+  <nav class="nav" id="nav" aria-label="Seções">
+    <a href="#/" data-r="">Hoje</a>
+    <a href="#/topicos" data-r="topicos">Tópicos</a>
+    <a href="#/listas" data-r="listas">Listas</a>
+    <a href="#/erros" data-r="erros">Erros <b class="badge" id="nErros" hidden></b></a>
+    <a href="#/simulado" data-r="simulado">Simulado</a>
+    <a href="#/final" data-r="final">Revisão final</a>
+    <a href="#/metodo" data-r="metodo">Método</a>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head"><h2 id="modalTitle"></h2><button class="icon-btn" id="modalClose" type="button" aria-label="Fechar">×</button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="noscript">Este app precisa de JavaScript ativado.</p></noscript>
+<script src="data/l1a.js"></script>
+<script src="data/l1b.js"></script>
+<script src="data/l2.js"></script>
+<script src="data/l3.js"></script>
+<script src="data/l4a.js"></script>
+<script src="data/l4b.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
