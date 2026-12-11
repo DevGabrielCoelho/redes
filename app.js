@@ -124,6 +124,8 @@
     const k = chave(txt);
     if (!k) return { ok: false };
     for (const a of aceitas) if (chave(a) === k) return { ok: true };
+    const um = k.match(/^(\d+)(bytes?|bits?|b|kb|kbytes?|mb|mbps|kbps|gbps|ms|s|seg|segundos?|ohm|nm|um|m|km|mhz|ghz|hz|x|vezes|pinos?|camadas?|rtts?|segmentos?|palavras?)$/);
+    if (um && aceitas.some(a => chave(a) === um[1])) return { ok: true };
     if (/^\d+$/.test(k)) {
       for (const a of aceitas) {
         const m = chave(a).match(/^(\d+)/);
